@@ -2,6 +2,8 @@
 
 COREX explores unified access to multiple AI models for business and general-purpose assistance.
 
+**Official website:** https://useacore.com/corex
+
 ## Scope
 
 Design goals include model selection, consistent user experience, reliability and cost awareness. Provider support and performance are subject to validation.
